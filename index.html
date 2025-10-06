@@ -92,6 +92,34 @@
                   </div>
                 </div>
               </div>
+
+              <!-- Region Selection Tools -->
+              <div class="field">
+                <div class="field-top">
+                  <label class="label">Chọn vùng thay màu</label>
+                  <button id="toggleRegionMode" class="btn btn-secondary region-toggle">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="3" width="6" height="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                      <rect x="15" y="3" width="6" height="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                      <rect x="3" y="15" width="6" height="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                      <rect x="15" y="15" width="6" height="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    Chọn vùng
+                  </button>
+                </div>
+                <p class="hint">=> Bật chế độ chọn vùng để thay đổi màu riêng cho từng khu vực</p>
+              </div>
+
+              <!-- Selected Regions List -->
+              <div id="regionsList" class="regions-container hidden">
+                <div class="regions-header">
+                  <label class="label">Vùng đã chọn</label>
+                  <button id="clearAllRegions" class="btn btn-secondary btn-sm">Xóa tất cả</button>
+                </div>
+                <div id="regionsContent" class="regions-content">
+                  <p class="no-regions">Chưa có vùng nào được chọn</p>
+                </div>
+              </div>
             </div>
           </div>
 
